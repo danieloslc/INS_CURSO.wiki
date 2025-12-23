@@ -1,6 +1,7 @@
 Instalaciones recomendadas - Curso de Next.js  -- 
 
 Necesarias
+
 [Visual Studio Code](https://code.visualstudio.com/)
 
 [Postman](https://www.postman.com/downloads/)
@@ -9,8 +10,8 @@ Necesarias
 
 [Git](https://git-scm.com/)
 
-git config --global user.name "Tu nombre"
-git config --global user.email "Tu correo"
+`git config --global user.name "Tu nombre"`
+`git config --global user.email "Tu correo"`
 
 
 [Node](https://nodejs.org/es/)
