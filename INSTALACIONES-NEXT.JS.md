@@ -1,6 +1,7 @@
-Instalaciones recomendadas - Curso de Next.js  -- 
+# **Instalaciones recomendadas - Curso de Next.js  -- **
 
-Necesarias
+## Necesarias
+
 
 [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -11,6 +12,7 @@ Necesarias
 [Git](https://git-scm.com/)
 
 `git config --global user.name "Tu nombre"`
+
 `git config --global user.email "Tu correo"`
 
 
@@ -27,13 +29,14 @@ Necesarias
 
 
  
-Descargar imágenes de Docker
+## Descargar imágenes de Docker
 
-docker pull mongo:6.0.6
-docker pull postgres:15.3
+`docker pull mongo:6.0.6`
+
+`docker pull postgres:15.3`
 
 
-Extensiones de VSCode   -----  Instalaciones adicionales
+## Extensiones de VSCode   -----  Instalaciones adicionales
 
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
 
@@ -67,12 +70,13 @@ Extensiones de VSCode   -----  Instalaciones adicionales
 
 [Docker VsCode](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 
-Chrome extensions
+## Chrome extensions
 
 [Redux Developer Tools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd/related)
 
 
-Tema y wallpaper que estoy usando:
+## Tema y wallpaper que estoy usando:
+
 [Aura Dark](https://marketplace.visualstudio.com/items?itemName=DaltonMenezes.aura-theme)
 
 [Iconos](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
