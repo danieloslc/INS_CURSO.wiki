@@ -1,5 +1,5 @@
-Welcome to the INS_CURSO wiki!
-Instalaciones recomendadas - Curso de Next.js
+Instalaciones recomendadas - Curso de Next.js  -- 
+
 Necesarias
 [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -11,6 +11,8 @@ Necesarias
 
 git config --global user.name "Tu nombre"
 git config --global user.email "Tu correo"
+
+
 [Node](https://nodejs.org/es/)
 
 [Google Chrome](https://www.google.com.mx/intl/es-419/chrome/?brand=CHBD&gclid=Cj0KCQiAtrnuBRDXARIsABiN-7AAMm13Ae3KDIib46Laxfe6tzD_w4yvDdpq5XsPw1eNlOkZ_0-3x3IaAvLEEALw_wcB&gclsrc=aw.ds)
@@ -21,12 +23,17 @@ git config --global user.email "Tu correo"
 
 [Table Plus](https://tableplus.com/)
 
+
+
+ 
 Descargar imágenes de Docker
 
 docker pull mongo:6.0.6
 docker pull postgres:15.3
-Extensiones de VSCode
-Instalaciones adicionales
+
+
+Extensiones de VSCode   -----  Instalaciones adicionales
+
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
 
 [Prisma](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)
@@ -60,7 +67,10 @@ Instalaciones adicionales
 [Docker VsCode](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 
 Chrome extensions
+
 [Redux Developer Tools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd/related)
+
+
 Tema y wallpaper que estoy usando:
 [Aura Dark](https://marketplace.visualstudio.com/items?itemName=DaltonMenezes.aura-theme)
 
